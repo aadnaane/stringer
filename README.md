@@ -1,8 +1,29 @@
-# Stringer
+<p align="center">
+  <img src="Stringer/Assets.xcassets/AppIcon.appiconset/StringerAppIcon.png" alt="Stringer app icon" width="144">
+</p>
+
+<h1 align="center">Stringer</h1>
+
+<p align="center"><strong>A visual, multi-instrument tuner for iPhone.</strong></p>
 
 Stringer is a native iOS instrument tuner built with SwiftUI and AVFoundation. It listens through the device microphone, detects the closest configured string, and shows whether the player should tune up or down using a large cents display and pitch-movement gauge.
 
 The interface keeps the instrument headstock visible. Every rendered string runs to its own winding post and tuning key, while the currently detected or manually selected string is highlighted.
+
+## Screenshots
+
+<table>
+  <tr>
+    <td align="center"><img src="docs/images/stringer-main.png" alt="Stringer main tuning screen"></td>
+    <td align="center"><img src="docs/images/stringer-instruments.png" alt="Stringer instrument selection menu"></td>
+    <td align="center"><img src="docs/images/stringer-tunings.png" alt="Stringer tuning selection menu"></td>
+  </tr>
+  <tr>
+    <td align="center"><strong>Main tuner</strong></td>
+    <td align="center"><strong>Instrument selection</strong></td>
+    <td align="center"><strong>Tuning presets</strong></td>
+  </tr>
+</table>
 
 ## Features
 
