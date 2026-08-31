@@ -1,0 +1,38 @@
+{
+  "configurations" : [
+    {
+      "id" : "4D943C89-8BEA-4A44-A64E-5D22244F4A96",
+      "name" : "Test Scheme Action",
+      "options" : {
+
+      }
+    }
+  ],
+  "defaultOptions" : {
+    "performanceAntipatternCheckerEnabled" : true,
+    "targetForVariableExpansion" : {
+      "containerPath" : "container:Stringer.xcodeproj",
+      "identifier" : "2AC04663304089320022C6E2",
+      "name" : "Stringer"
+    }
+  },
+  "testTargets" : [
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Stringer.xcodeproj",
+        "identifier" : "2AC04670304089340022C6E2",
+        "name" : "StringerTests"
+      }
+    },
+    {
+      "parallelizable" : true,
+      "target" : {
+        "containerPath" : "container:Stringer.xcodeproj",
+        "identifier" : "2AC0467A304089340022C6E2",
+        "name" : "StringerUITests"
+      }
+    }
+  ],
+  "version" : 1
+}
